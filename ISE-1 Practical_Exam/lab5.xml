@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AbsoluteLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:id="@+id/imageView2"
+        android:layout_width="339dp"
+        android:layout_height="221dp"
+        android:layout_x="40dp"
+        android:layout_y="55dp"
+        android:src="@drawable/lab5"
+        tools:layout_editor_absoluteX="108dp"
+        tools:layout_editor_absoluteY="62dp" />
+
+    <TextView
+        android:id="@+id/textView2"
+        android:layout_width="338dp"
+        android:layout_height="189dp"
+        android:layout_x="33dp"
+        android:layout_y="327dp"
+        android:text="Database Engineering Lab:
+        \nThe Database Engineering lab is used to perform practicals of Database Engineering, Web Technology, Java Programming, Domain specific mini project and Computer Network Laboratory. The software's that are installed includes Ubuntu OS, MySQL, MongoDB, GCC, g++ and Open JDK packages.
+\n\nKey Features and Facilities:
+\n1.Dell OptiPlex 3020 Machines
+\n2.6 KVA Rudra UPS" />
+
+    <Button
+        android:id="@+id/button2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_x="164dp"
+        android:layout_y="590dp"
+        android:text="Back" />
+</AbsoluteLayout>

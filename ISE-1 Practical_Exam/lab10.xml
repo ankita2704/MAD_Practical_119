@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AbsoluteLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:id="@+id/imageView2"
+        android:layout_width="349dp"
+        android:layout_height="221dp"
+        android:layout_x="32dp"
+        android:layout_y="48dp"
+        android:src="@drawable/lab10"
+        tools:layout_editor_absoluteX="108dp"
+        tools:layout_editor_absoluteY="62dp" />
+
+    <TextView
+        android:id="@+id/textView2"
+        android:layout_width="354dp"
+        android:layout_height="wrap_content"
+        android:layout_x="28dp"
+        android:layout_y="327dp"
+        android:text="Python Programming Lab:
+\nThe Python Programming lab is used to perform practicals of Compiler Construction, BDA, Operating System, Database Engineering and Compiler Construction. The software's that are installed includes Ubuntu OS, PyCharm editor, Atom editor, Brackets editor, GCC, g++ and Open JDK packages.
+\n\nKey Features and Facilities:
+\n1.Dell OptiPlex 3020 Machines
+\n2.6 KVA Renutron UPS
+\n3.Canon Image Class LBC6030w Printer "/>
+
+    <Button
+        android:id="@+id/button2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_x="164dp"
+        android:layout_y="590dp"
+        android:text="Back" />
+</AbsoluteLayout>

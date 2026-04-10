@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AbsoluteLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:id="@+id/imageView2"
+        android:layout_width="349dp"
+        android:layout_height="221dp"
+        android:layout_x="32dp"
+        android:layout_y="48dp"
+        android:src="@drawable/lab9"
+        tools:layout_editor_absoluteX="108dp"
+        tools:layout_editor_absoluteY="62dp" />
+
+    <TextView
+        android:id="@+id/textView2"
+        android:layout_width="354dp"
+        android:layout_height="wrap_content"
+        android:layout_x="28dp"
+        android:layout_y="327dp"
+        android:text="Web Technology Lab:
+\nThe Web Technology lab is used to perform practicals of Web Technology, Advance C Programming, Java Programming, CNN and Domain specific mini project. The software's that are installed includes Ubuntu and Window OS, XAMPP server, Wampserver, Atom editor, Brackets editor, GCC, and Open JDK packages.
+\n\nKey Features and Facilities:
+\n1.Dell OptiPlex 5090 Machines
+\n2.HP Laser Jet M1522 Printer
+\n3.6 KVA Renutron UPS" />
+
+    <Button
+        android:id="@+id/button2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_x="164dp"
+        android:layout_y="590dp"
+        android:text="Back" />
+</AbsoluteLayout>
